@@ -168,7 +168,7 @@
                         <TextBlock Text="OpenAI API Key Required" FontWeight="SemiBold"
                                    Foreground="#92400E" VerticalAlignment="Center"/>
                     </StackPanel>
-                    <TextBlock Text="Enter your API key to enable AI generation. Your key is stored locally."
+                    <TextBlock Text="Enter your API key to enable AI generation. Your key is encrypted and stored on this computer."
                                FontSize="12" Foreground="#A16207" TextWrapping="Wrap" Margin="0,0,0,10"/>
                     <Grid>
                         <Grid.ColumnDefinitions>

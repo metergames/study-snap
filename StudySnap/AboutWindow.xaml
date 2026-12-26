@@ -31,7 +31,7 @@
                 <TextBlock Text="StudySnap" FontSize="24" FontWeight="Bold" 
                            Foreground="#111827" HorizontalAlignment="Center"/>
                 
-                <TextBlock Text="Version 1.0.0" FontSize="12" Foreground="#6B7280" 
+                <TextBlock Text="Version 1.0.2" FontSize="12" Foreground="#6B7280" 
                            HorizontalAlignment="Center" Margin="0,5,0,0"/>
             </StackPanel>
 
